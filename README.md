@@ -34,4 +34,4 @@ I'm a software consultant, product designer, and independent builder interested 
 
 ---
 
-*Building software for the real world.*
+*Understand, Build, Improve.*
